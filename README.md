@@ -10,6 +10,16 @@ This library models that effect in [Dyad](https://help.juliahub.com/dyad). You
 get a friction brake, the disk and pad it heats up, and enough of a car around
 them to drive a realistic cycle and watch the temperatures climb.
 
+## Get this demo
+
+This demo is part of the [DyadDemos](https://github.com/DyadLang/DyadDemos) collection.
+Get it on its own with:
+
+```sh
+git clone https://github.com/DyadLang/FrictionBrakeDemo.git
+cd FrictionBrakeDemo
+```
+
 ## Models
 
 The following Dyad models are defined in the `dyad/` directory:
@@ -56,7 +66,7 @@ standalone verification.
 
 Requires Dyad 3.6 (Julia 1.13.4). See the [upgrade validation report](docs/upgrade-3.6-validation.md) for analysis results and regression checks ([3.5 record](docs/upgrade-3.5-validation.md)).
 
-Download this folder to your machine and open it in VS Code with the [Dyad
+Open the cloned folder in VS Code with the [Dyad
 extension](https://help.juliahub.com/dyad/dev/getting_started/).
 
 ## Running Experiments
